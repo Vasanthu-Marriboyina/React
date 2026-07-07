@@ -1,0 +1,56 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#logo{
+    margin-left: 200px;
+    font-weight: bold;
+    font-size: 30px;
+
+}
+#logo span{
+    color: aqua;
+}
+.navbar{
+    height: 07vh;
+    width: 600px;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(128, 128, 184);
+    margin-left: 400px;
+    position: absolute;
+    top: 10px;
+}
+.navbar a{
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+    padding: 10px;
+    /* color: red; */
+}
+#login{
+    height: 50px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    font-weight: bold;
+    border: none;
+    margin-left: 500px;
+    /* margin-top: -300px; */
+    position: absolute;
+    top: 10px;
+    left: 600px;
+}
+
+.snap-body{
+    height: 100vh;
+    /* border: 2px solid; */
+    background-image: url("https://themewagon.com/wp-content/uploads/2023/07/SnapX.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
