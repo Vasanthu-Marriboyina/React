@@ -1,0 +1,85 @@
+.contest_container {
+    margin: 100px;
+    padding: 60px 40px;
+    background-image: url("../../assets/images/closed-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.contest_heading {
+    color: #00d4ff;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contest_title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 60px;
+    color: #00d4ff;
+}
+
+.contest_title span {
+    color: black;
+}
+
+#contest_cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.contest_card {
+    width: 32%;
+}
+
+.contest_image {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.contest_inner {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.participants {
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    width: 48%;
+    box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.participants h4 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.participants p {
+    color: gray;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.contest_btn {
+    display: block;
+    margin: 40px auto;
+    padding: 15px 35px;
+    border: 2px solid #00d4ff;
+    background: white;
+    color: #00d4ff;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contest_btn:hover {
+    background: #00d4ff;
+    color: white;
+}

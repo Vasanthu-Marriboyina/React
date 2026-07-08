@@ -1,0 +1,48 @@
+.custom-carousel {
+  width: 80%;
+  margin: -80px auto 50px;
+  margin-top: 280px;
+  position-try: relatiive;
+}
+
+.carousel-item {
+  padding: 20px;
+}
+
+.carousel-item img {
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.carousel-item img:hover {
+  transform: scale(1.03);
+}
+
+/* .round-btn{
+    height: 50px;
+    width: 50px;
+    background-color: #00d4ff;
+    border-radius: 50px;
+} */
+
+/* Previous & Next Buttons */
+/* .carousel-control-prev,
+.carousel-control-next {
+  width: 30px;
+  height: 50px;
+  background-color: #00d4ff;
+  border-radius: 100%;
+  transform: translateY(200%);
+  /* border: none; */
+
+
+/* Left side */
+/* .carousel-control-prev {
+    left: -70px;
+}
+
+/* Right side */
+
+
+

@@ -1,0 +1,44 @@
+#banner{
+    height: 100vh;
+    overflow: hidden;
+}
+.heading{
+    height: 20vh;
+    width: 900px;
+    text-align: center;
+    color: aliceblue;
+    margin-top: -500px;
+    margin-left: 300px;
+    
+}
+.heading h1{
+    font-weight: bold;
+    font-size: 50px;
+    overflow: hidden;
+}
+.heading h1 span{
+    color: #00d4ff;
+}
+#button_div{
+    height: 10vh;
+    margin-top: 100px;
+}
+.btn-normal{
+    height: 50px;
+    background: none;
+    border: 2px solid aliceblue;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    
+}
+.btn-solid{
+    margin-left: 20px;
+    height: 50px;
+    background: none;
+    color: aliceblue;
+    font-weight: bold;
+    border: none;
+}

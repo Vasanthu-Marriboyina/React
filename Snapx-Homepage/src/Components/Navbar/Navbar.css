@@ -1,0 +1,55 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+#nav{
+    height: 10vh;
+    background-color: aliceblue;
+}
+
+#logo{
+    margin-left: 200px;
+    font-weight: bold;
+    font-size: 30px;
+    position: absolute;
+    top: 10px;
+
+}
+#logo span{
+    color: aqua;
+}
+.navbar{
+    height: 10vh;
+    width: 600px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #00d4ff;
+    margin-left: 400px;
+    
+}
+.navbar a{
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+    /* padding: 10px; */
+    /* color: red; */
+    padding: 0px 20px;
+}
+#login{
+    height: 50px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    color: rgb(68, 169, 187);
+    font-weight: bold;
+    /* border: none; */
+    margin-left: 500px;
+    /* margin-top: -300px; */
+    position: absolute;
+    top: 10px;
+    left: 600px;
+    border: 2px solid rgb(68, 169, 187);
+}
+
